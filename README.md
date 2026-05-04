@@ -1,50 +1,31 @@
-# Welcome to your Expo app 👋
+# HostelBird Pro - Build and Break Hackathon Solution
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 🚀 Overview
+HostelBird Pro is a premium enhancement module for the HostelBird app, designed to solve critical UX gaps and improve the overall student residence experience.
 
-## Get started
+## 1. Problem Identified (The 'Break')
+*   **Opaque Maintenance Pipeline:** No transparent way for students to track maintenance requests, leading to anxiety and repeated follow-ups.
+*   **Manual Inventory Disputes:** Absence of a digital record for room conditions during check-in, causing unfair security deposit deductions.
+*   **Search Friction:** Non-functional tabs (Bus/Co-live) and lack of granular filters/autosuggestions make finding the right stay difficult.
+*   **Weak Loyalty Loop:** Bird Coins exist but lack an engaging referral or rewards dashboard.
 
-1. Install dependencies
+## 2. Why it Matters
+*   **Brand Trust:** Disputes over damages hurt the platform's reputation.
+*   **User Retention:** A transparent maintenance system is the #1 pain point for long-term hostel residents.
+*   **Growth:** A functional referral system is essential for organic student-to-student growth.
 
-   ```bash
-   npm install
-   ```
+## 3. Our Solution (The 'Build')
+We have redesigned and built a high-fidelity functional prototype with 4 core modules:
+*   **Smart Explore:** Fixed the Search UI with **Working Filters** and **Location Autosuggest**.
+*   **Maintenance Radar:** A live timeline (Reported -> Assigned -> Fixing -> Verified) for 100% transparency.
+*   **Digital Inventory Audit:** A photo-evidence system for room check-ins with digital timestamps.
+*   **Rewards & Referral:** A gamified 'Bird Coin' dashboard to drive engagement and viral growth.
 
-2. Start the app
+## 4. Proof of Implementation
+*   **Tech Stack:** React Native, Expo, Reanimated, Ionicons.
+*   **Live Demo:** Integrated into the `app/(tabs)` structure.
+*   **Codebase:** Clean, modular, and designed for scalability.
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+**Submitted by:** Anoop Singh (Anoop-singh225)
+**Date:** 04 May 2026
